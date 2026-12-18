@@ -1,0 +1,353 @@
+[
+  {
+    "slug": "man-hinh-thong-minh-lg-stand-by-me-2-27-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "27 inch",
+    "price": 19990000,
+    "specs": {
+      "Kích thước màn hình": "27 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Màn hình/Tivi thông minh"
+    }
+  },
+  {
+    "slug": "smart-tivi-lg-qned-4k-43-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "43 inch",
+    "price": 9190000,
+    "specs": {
+      "Kích thước màn hình": "43 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QNED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-lg-qned-4k-65-inch-2026",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 16990000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QNED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-lg-uhd-4k-65-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 14090000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-lg-uhd-4k-65-inch-2026",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 14490000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-samsung-neo-qled-4k-55-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "55 inch",
+    "price": 16390000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QLED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-samsung-qled-4k-55-inch-2025",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "55 inch",
+    "price": 13990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QLED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-samsung-the-serif-qled-4k-65-inch-2024",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 19990000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QLED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-samsung-uhd-4k-75-inch-2025",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "75 inch",
+    "price": 19990000,
+    "specs": {
+      "Kích thước màn hình": "75 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "smart-tivi-samsung-uhd-4k-98-inch-2024",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "98 inch",
+    "price": 39390000,
+    "specs": {
+      "Kích thước màn hình": "98 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-4k-55-inch",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "55 inch",
+    "price": 16990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-4k-65-inch",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 21490000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-mini-led-4k-65-inch-2024",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 37490000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-mini-led-4k-65-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "65 inch",
+    "price": 40990000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-mini-led-4k-85-inch-2024",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "85 inch",
+    "price": 109990000,
+    "specs": {
+      "Kích thước màn hình": "85 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-uhd-4k-43-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "43 inch",
+    "price": 10990000,
+    "specs": {
+      "Kích thước màn hình": "43 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-sony-uhd-4k-55-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "55 inch",
+    "price": 13990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-tcl-4k-55-inch-55p638",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "55 inch",
+    "price": 7990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-tcl-qd-mini-led-4k-55-inch-2026",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "55 inch",
+    "price": 12990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-tcl-qd-miniled-144hz-4k-75-inch-2025",
+    "price_type": "Giá tham khảo theo danh sách bán lẻ; cần rà soát khi cập nhật",
+    "size": "75 inch",
+    "price": 35590000,
+    "specs": {
+      "Kích thước màn hình": "75 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-tcl-qled-4k-50-inch-2026",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "50 inch",
+    "price": 9990000,
+    "specs": {
+      "Kích thước màn hình": "50 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QLED",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-tcl-uhd-4k-65-inch-2025",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "65 inch",
+    "price": 11490000,
+    "specs": {
+      "Kích thước màn hình": "65 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Google TV (theo tên sản phẩm)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "google-tivi-xiaomi-s-mini-led-4k-55-inch-2026",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "55 inch",
+    "price": 14990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "tivi-xiaomi-a-fhd-43-inch-2026",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "43 inch",
+    "price": 4990000,
+    "specs": {
+      "Kích thước màn hình": "43 inch",
+      "Độ phân giải": "Full HD",
+      "Công nghệ hiển thị": "LED/LCD (theo dòng máy)",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "tivi-xiaomi-a-pro-4k-43-inch-qled-2026",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "43 inch",
+    "price": 6990000,
+    "specs": {
+      "Kích thước màn hình": "43 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "QLED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Wi-Fi, HDMI (cần xác nhận theo model)"
+    }
+  },
+  {
+    "slug": "xiaomi-smart-display-s-mini-led-55-inch-2025",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "55 inch",
+    "price": 11990000,
+    "specs": {
+      "Kích thước màn hình": "55 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Màn hình/Tivi thông minh"
+    }
+  },
+  {
+    "slug": "xiaomi-smart-display-s-mini-led-75-inch-2025",
+    "price_type": "Giá ước tính tham khảo; cần xác minh đúng mã model và chỉnh trong Admin",
+    "size": "75 inch",
+    "price": 23990000,
+    "specs": {
+      "Kích thước màn hình": "75 inch",
+      "Độ phân giải": "4K UHD (theo tên mẫu)",
+      "Công nghệ hiển thị": "Mini LED",
+      "Hệ điều hành": "Smart TV (cần xác nhận phiên bản hệ điều hành)",
+      "Kết nối": "Màn hình/Tivi thông minh"
+    }
+  }
+]

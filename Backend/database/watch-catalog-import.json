@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "apple-watch-se-3-40mm-gps-vien-nhom-day-cao-su",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 6490000,
+    "size": "40 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "40 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "apple-watch-se-3-40mm-gps-vien-nhom-day-cao-su-size-ml",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 6990000,
+    "size": "40 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "40 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "apple-watch-series-11-42mm-gps-vien-nhom-day-cao-su",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 10490000,
+    "size": "42 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "42 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "apple-watch-series-12-42mm-gps-vien-nhom-day-cao-su",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 11490000,
+    "size": "42 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "42 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "apple-watch-ultra-4-49mm-5g-vien-titan-day-ocean",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 23990000,
+    "size": "49 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "49 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "apple-watch-ultra-4-49mm-5g-vien-titan-day-titan",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 28990000,
+    "size": "49 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "49 mm",
+      "Kết nối": "GPS (theo tên SKU); tương thích iPhone",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "iPhone / watchOS"
+    }
+  },
+  {
+    "slug": "garmin-forerunner-165",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 3990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi chạy bộ, thể thao và sức khỏe",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "garmin-forerunner-55",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 2690000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi chạy bộ, thể thao và sức khỏe",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "garmin-forerunner-70",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 5750000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi chạy bộ, thể thao và sức khỏe",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "huawei-band-11-pro-khung-kim-loai",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 1590000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Vòng đeo tay thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "huawei-watch-fit-5-pro",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 4990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "huawei-watch-gt-6",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 3990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "huawei-watch-gt-6-pro",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 6590000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "huawei-watch-gt7-41mm",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 4990000,
+    "size": "41 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "41 mm",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "oppo-watch-s-day-vai",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 5490000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "oppo-watch-x",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 7490000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "oppo-watch-x3",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 12990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-fit-3",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 690000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Vòng đeo tay thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-watch-ultra-2025",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 12490000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-watch-ultra2",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 17990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-watch8",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 7490000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-watch8-44mm",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 7490000,
+    "size": "44 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "44 mm",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-watch9-40mm",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 9490000,
+    "size": "40 mm",
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "40 mm",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "xiaomi-mi-band-10-pro",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 1990000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Vòng đeo tay thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "xiaomi-mi-band-9-active",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 630000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Vòng đeo tay thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-watch-6-active",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 1190000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "xiaomi-watch-s4",
+    "price_type": "Giá tham khảo bán lẻ; cần rà soát khi cập nhật",
+    "price": 3490000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  },
+  {
+    "slug": "xiaomi-watch-s5",
+    "price_type": "Giá ước tính tham khảo; cần kiểm tra đúng phiên bản/dây và chỉnh trong Admin",
+    "price": 4690000,
+    "size": null,
+    "specs": {
+      "Loại thiết bị": "Đồng hồ thông minh",
+      "Kích thước mặt": "Xác nhận theo phiên bản dây/vỏ",
+      "Kết nối": "Bluetooth; tính năng GPS/eSIM tùy mẫu",
+      "Tính năng": "Theo dõi sức khỏe, vận động và thông báo (tùy mẫu)",
+      "Tương thích": "Android và iOS tùy tính năng"
+    }
+  }
+]

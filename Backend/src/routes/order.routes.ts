@@ -1,0 +1,14 @@
+import { Router } from "express";
+import type { Request, Response, NextFunction } from "express";
+import { cancelMyOrder, checkout, myOrderDetail, myOrders, requestMyReturn, revertOrderToCart, shippingMethods } from "../controllers/order.controller";
+import { requireAuth } from "../middlewares/auth.middleware";
+import { requireRoles } from "../middlewares/admin.middleware";
+const router = Router();
+router.get("/shipping-methods", shippingMethods);
+router.post("/", requireAuth, requireRoles("CUSTOMER"), checkout);
+router.get("/", requireAuth, requireRoles("CUSTOMER"), myOrders);
+router.post("/:orderId/cancel", requireAuth, requireRoles("CUSTOMER"), cancelMyOrder);
+router.post("/:orderId/revert-to-cart", requireAuth, requireRoles("CUSTOMER"), revertOrderToCart);
+router.post("/:orderId/returns", requireAuth, requireRoles("CUSTOMER"), requestMyReturn);
+router.get("/:orderId", requireAuth, requireRoles("CUSTOMER"), myOrderDetail);
+export default router;

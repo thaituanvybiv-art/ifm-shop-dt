@@ -1,0 +1,509 @@
+[
+  {
+    "name": "iPhone 14 Pro Max",
+    "slug": "iphone-14-pro-max",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-14-pro-max/01.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-14-pro-max/02.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-14-pro-max/03.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-14-pro-max/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy A57",
+    "slug": "samsung-galaxy-a57",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a57/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a57/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a57/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a57/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy S25 FE",
+    "slug": "samsung-galaxy-s25-fe",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-fe/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-fe/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-fe/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-fe/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy S25 Ultra",
+    "slug": "samsung-galaxy-s25-ultra",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-ultra/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-ultra/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-ultra/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s25-ultra/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy S26 Ultra",
+    "slug": "samsung-galaxy-s26-ultra",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s26-ultra/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s26-ultra/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s26-ultra/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-s26-ultra/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Z Fold7",
+    "slug": "samsung-galaxy-z-fold7",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold7/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold7/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold7/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold7/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Z Fold8 Ultra 5G",
+    "slug": "samsung-galaxy-z-fold8-ultra-5g",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold8-ultra-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold8-ultra-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold8-ultra-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-z-fold8-ultra-5g/04.webp"
+    ]
+  },
+  {
+    "name": "vivo V60 Lite 5G",
+    "slug": "vivo-v60-lite-5g",
+    "brand": "vivo",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v60-lite-5g/01.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v60-lite-5g/02.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v60-lite-5g/03.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v60-lite-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Vivo V70 FE 5G",
+    "slug": "vivo-v70-fe-5g",
+    "brand": "vivo",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v70-fe-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v70-fe-5g/02.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v70-fe-5g/03.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v70-fe-5g/04.jpg"
+    ]
+  },
+  {
+    "name": "vivo V80 Lite 5G",
+    "slug": "vivo-v80-lite-5g",
+    "brand": "vivo",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-v80-lite-5g/01.jpg"
+    ]
+  },
+  {
+    "name": "Vivo X300 Ultra",
+    "slug": "vivo-x300-ultra",
+    "brand": "vivo",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-x300-ultra/01.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-x300-ultra/02.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-x300-ultra/03.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-x300-ultra/04.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-x300-ultra/05.webp"
+    ]
+  },
+  {
+    "name": "vivo Y39 5G",
+    "slug": "vivo-y39-5g",
+    "brand": "vivo",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-y39-5g/01.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-y39-5g/02.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-y39-5g/03.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-y39-5g/04.jpg",
+      "/uploads/products/zip-import-anh-shop/vivo/vivo-y39-5g/05.webp"
+    ]
+  },
+  {
+    "name": "POCO X8 Pro Max",
+    "slug": "poco-x8-pro-max",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/poco-x8-pro-max/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/poco-x8-pro-max/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/poco-x8-pro-max/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/poco-x8-pro-max/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi 17T 5G",
+    "slug": "xiaomi-17t-5g",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi 17T Pro 5G",
+    "slug": "xiaomi-17t-pro-5g",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-pro-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-pro-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-pro-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-17t-pro-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi POCO F8 Pro 5G",
+    "slug": "xiaomi-poco-f8-pro-5g",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f8-pro-5g/01.jpg",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f8-pro-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f8-pro-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f8-pro-5g/04.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f8-pro-5g/05.jpg"
+    ]
+  },
+  {
+    "name": "Xiaomi POCO F9 Ultra 5G",
+    "slug": "xiaomi-poco-f9-ultra-5g",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f9-ultra-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f9-ultra-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f9-ultra-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-poco-f9-ultra-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Note 15",
+    "slug": "xiaomi-redmi-note-15",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-15/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-15/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-15/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-15/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy A37",
+    "slug": "samsung-galaxy-a37",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a37/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a37/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a37/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a37/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy A08",
+    "slug": "samsung-galaxy-a08",
+    "brand": "Samsung",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a08/01.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a08/02.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a08/03.webp",
+      "/uploads/products/zip-import-anh-shop/samsung/samsung-galaxy-a08/04.webp"
+    ]
+  },
+  {
+    "name": "realme C85 5G",
+    "slug": "realme-c85-5g",
+    "brand": "realme",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/realme/realme-c85-5g/01.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c85-5g/02.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c85-5g/03.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c85-5g/04.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c85-5g/05.jpg"
+    ]
+  },
+  {
+    "name": "realme C100x 4GB",
+    "slug": "realme-c100x-4gb",
+    "brand": "realme",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/realme/realme-c100x-4gb/01.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c100x-4gb/02.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c100x-4gb/03.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c100x-4gb/04.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-c100x-4gb/05.webp"
+    ]
+  },
+  {
+    "name": "iPhone 16 Pro Max",
+    "slug": "iphone-16-pro-max",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16-pro-max/01.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16-pro-max/02.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16-pro-max/03.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16-pro-max/04.webp"
+    ]
+  },
+  {
+    "name": "iPhone 15",
+    "slug": "iphone-15",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-15/01.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-15/02.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-15/03.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-15/04.jpg"
+    ]
+  },
+  {
+    "name": "iPhone 16",
+    "slug": "iphone-16",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16/01.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16/02.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16/03.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16/04.webp"
+    ]
+  },
+  {
+    "name": "iPhone 16e",
+    "slug": "iphone-16e",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16e/01.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16e/02.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-16e/03.webp"
+    ]
+  },
+  {
+    "name": "iPhone 17",
+    "slug": "iphone-17",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17/01.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17/02.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17/03.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17/04.jpg"
+    ]
+  },
+  {
+    "name": "iPhone 17 Pro Max",
+    "slug": "iphone-17-pro-max",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17-pro-max/01.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17-pro-max/02.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17-pro-max/03.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-17-pro-max/04.jpg"
+    ]
+  },
+  {
+    "name": "iPhone 18 Pro Max",
+    "slug": "iphone-18-pro-max",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-18-pro-max/01.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-18-pro-max/02.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-18-pro-max/03.jpg",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-18-pro-max/04.jpg"
+    ]
+  },
+  {
+    "name": "iPhone Duo",
+    "slug": "iphone-duo",
+    "brand": "Apple",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/apple/iphone-duo/01.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-duo/02.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-duo/03.webp",
+      "/uploads/products/zip-import-anh-shop/apple/iphone-duo/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Note 17 5G",
+    "slug": "xiaomi-redmi-note-17-5g",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17-5g/04.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17-5g/05.webp"
+    ]
+  },
+  {
+    "name": "OPPO A6 Pro 8GB",
+    "slug": "oppo-a6-pro-8gb",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a6-pro-8gb/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a6-pro-8gb/02.jpg",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a6-pro-8gb/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a6-pro-8gb/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Find X10 5G",
+    "slug": "oppo-find-x10-5g",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-5g/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Find X10 Pro Max",
+    "slug": "oppo-find-x10-pro-max",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-pro-max/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-pro-max/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-pro-max/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x10-pro-max/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Find X9 Ultra",
+    "slug": "oppo-find-x9-ultra",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9-ultra/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9-ultra/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9-ultra/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9-ultra/04.jpg"
+    ]
+  },
+  {
+    "name": "OPPO Find X9s",
+    "slug": "oppo-find-x9s",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9s/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9s/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9s/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-find-x9s/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Reno15 5G 12GB",
+    "slug": "oppo-reno15-5g-12gb",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno15-5g-12gb/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno15-5g-12gb/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno15-5g-12gb/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno15-5g-12gb/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Reno16 F 5G",
+    "slug": "oppo-reno16-f-5g",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno16-f-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno16-f-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno16-f-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-reno16-f-5g/04.webp"
+    ]
+  },
+  {
+    "name": "realme P4 Power 5G",
+    "slug": "realme-p4-power-5g",
+    "brand": "realme",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/realme/realme-dien-thoai-realme-p4-power-5g/01.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-dien-thoai-realme-p4-power-5g/02.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-dien-thoai-realme-p4-power-5g/03.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-dien-thoai-realme-p4-power-5g/04.jpg"
+    ]
+  },
+  {
+    "name": "realme 16T 5G 8GB",
+    "slug": "realme-16t-5g-8gb",
+    "brand": "realme",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/realme/realme-16t-5g-8gb/01.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-16t-5g-8gb/02.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-16t-5g-8gb/03.jpg",
+      "/uploads/products/zip-import-anh-shop/realme/realme-16t-5g-8gb/04.jpg"
+    ]
+  },
+  {
+    "name": "OPPO A7 Pro 5G",
+    "slug": "oppo-a7-pro-5g",
+    "brand": "OPPO",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a7-pro-5g/01.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a7-pro-5g/02.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a7-pro-5g/03.webp",
+      "/uploads/products/zip-import-anh-shop/oppo/oppo-a7-pro-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Note 17",
+    "slug": "xiaomi-redmi-note-17",
+    "brand": "Xiaomi",
+    "category": "Điện thoại",
+    "images": [
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17/01.png",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17/02.png",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17/03.png",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17/04.webp",
+      "/uploads/products/zip-import-anh-shop/xiaomi/xiaomi-redmi-note-17/05.webp"
+    ]
+  }
+]

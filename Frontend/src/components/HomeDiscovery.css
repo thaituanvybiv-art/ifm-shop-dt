@@ -1,0 +1,302 @@
+/* Apple-style Multi-Category Cards & Brand SVG Logo Strip (Light & Dark Mode) */
+
+.ifm-discovery-section {
+  padding: 1.5rem 0 0.75rem;
+}
+
+.ifm-discovery-eyebrow {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bs-primary);
+}
+
+.ifm-discovery-heading {
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--bs-emphasis-color);
+  margin: 0.2rem 0 0;
+}
+
+/* 4 Category Cards */
+.ifm-cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.7rem;
+  padding: 1.35rem 1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  color: var(--bs-emphasis-color);
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+[data-bs-theme="dark"] .ifm-cat-card {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.09);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.ifm-cat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 113, 227, 0.42);
+  box-shadow: 0 16px 32px rgba(0, 113, 227, 0.12);
+  color: var(--bs-primary);
+}
+
+[data-bs-theme="dark"] .ifm-cat-card:hover {
+  background: rgba(59, 130, 246, 0.09);
+  border-color: rgba(96, 165, 250, 0.42);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.4);
+  color: #60a5fa;
+}
+
+.ifm-cat-card:active {
+  transform: scale(0.97);
+  transition-duration: 90ms;
+}
+
+.ifm-cat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  background: rgba(0, 113, 227, 0.09);
+  color: var(--bs-primary);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, color 180ms ease;
+}
+
+[data-bs-theme="dark"] .ifm-cat-icon {
+  background: rgba(59, 130, 246, 0.15);
+  color: #60a5fa;
+}
+
+.ifm-cat-card:hover .ifm-cat-icon {
+  transform: scale(1.06);
+  background: var(--bs-primary);
+  color: #ffffff;
+}
+
+.ifm-cat-name {
+  font-weight: 700;
+  font-size: 0.98rem;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.ifm-cat-sub {
+  font-size: 0.78rem;
+  color: var(--bs-secondary-color);
+  line-height: 1.3;
+}
+
+/* Inline SVG Brand Logo Grid */
+.ifm-brand-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.ifm-brand-logo-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 62px;
+  padding: 0 0.85rem;
+  border-radius: 1rem;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  color: var(--bs-emphasis-color);
+  text-decoration: none;
+  opacity: 0.86;
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    box-shadow 220ms ease,
+    color 180ms ease,
+    opacity 180ms ease,
+    background-color 180ms ease;
+}
+
+[data-bs-theme="dark"] .ifm-brand-logo-tile {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(255, 255, 255, 0.09);
+  color: #e5e7eb;
+}
+
+.ifm-brand-logo-tile:hover,
+.ifm-brand-logo-tile.is-active {
+  opacity: 1;
+  transform: translateY(-2px);
+  border-color: rgba(0, 113, 227, 0.45);
+  color: var(--bs-primary);
+  box-shadow: 0 10px 24px rgba(0, 113, 227, 0.12);
+}
+
+[data-bs-theme="dark"] .ifm-brand-logo-tile:hover,
+[data-bs-theme="dark"] .ifm-brand-logo-tile.is-active {
+  background: rgba(59, 130, 246, 0.12);
+  border-color: rgba(96, 165, 250, 0.45);
+  color: #60a5fa;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+}
+
+.ifm-brand-logo-tile:active {
+  transform: scale(0.96);
+  transition-duration: 90ms;
+}
+
+.ifm-brand-logo-svg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.ifm-brand-logo-svg svg {
+  max-width: 100%;
+  height: auto;
+  max-height: 26px;
+}
+
+/* ProductsPage Dynamic Filter Bar */
+.ifm-cat-pills-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ifm-cat-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 90ms ease-out;
+}
+
+[data-bs-theme="dark"] .ifm-cat-pill-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.ifm-cat-pill-btn:hover {
+  border-color: rgba(0, 113, 227, 0.45);
+  color: var(--bs-primary);
+}
+
+.ifm-cat-pill-btn:active {
+  transform: scale(0.96);
+}
+
+.ifm-cat-pill-btn.is-active {
+  background: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #ffffff;
+}
+
+.ifm-filter-card {
+  border-radius: 1.25rem;
+  border: 1px solid var(--bs-border-color);
+  background: var(--bs-body-bg);
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+}
+
+[data-bs-theme="dark"] .ifm-filter-card {
+  background: #181c24;
+  border-color: rgba(255, 255, 255, 0.09);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+.ifm-filter-group-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0.55rem;
+}
+
+.ifm-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--bs-border-color);
+  background: transparent;
+  color: var(--bs-body-color);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, transform 90ms ease-out;
+}
+
+.ifm-filter-chip:hover {
+  border-color: rgba(0, 113, 227, 0.45);
+  color: var(--bs-primary);
+}
+
+.ifm-filter-chip:active {
+  transform: scale(0.96);
+}
+
+.ifm-filter-chip.is-active {
+  background: rgba(0, 113, 227, 0.14);
+  border-color: var(--bs-primary);
+  color: var(--bs-primary);
+  font-weight: 600;
+}
+
+[data-bs-theme="dark"] .ifm-filter-chip.is-active {
+  background: rgba(59, 130, 246, 0.22);
+  color: #93c5fd;
+  border-color: #60a5fa;
+}
+
+@media (max-width: 991.98px) {
+  .ifm-brand-logo-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ifm-brand-logo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .ifm-brand-logo-tile {
+    height: 54px;
+    padding: 0 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ifm-cat-card,
+  .ifm-cat-icon,
+  .ifm-brand-logo-tile,
+  .ifm-cat-pill-btn,
+  .ifm-filter-chip {
+    transition: none;
+  }
+}

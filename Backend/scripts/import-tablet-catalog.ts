@@ -1,0 +1,72 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import sql from "mssql";
+import { connectDatabase, pool } from "../src/config/database";
+type Product = { name: string; slug: string; brand: string; category: string; images: string[] };
+type Entry = { slug: string; price_type: string; colors: string[]; configs: { ram: string; storage: string; price: number }[]; specs: Record<string, string> };
+async function main() {
+  const products = JSON.parse(await readFile(path.resolve("database/tablet-image-import-manifest.json"), "utf8")) as Product[];
+  const catalog = JSON.parse(await readFile(path.resolve("database/tablet-catalog-import.json"), "utf8")) as Entry[];
+  const bySlug = new Map(catalog.map(p => [p.slug, p]));
+  if (products.length !== 34 || catalog.length !== products.length || products.some(p => !bySlug.has(p.slug) || p.images.length < 1 || p.images.length > 8)) throw new Error("Danh sách tablet và dữ liệu cấu hình không khớp.");
+  await connectDatabase();
+  const transaction = new sql.Transaction(pool), added: string[] = [], skipped: string[] = [];
+  let imageCount = 0, variantCount = 0;
+  try {
+    await transaction.begin();
+    const categoryResult = await new sql.Request(transaction).input("name", sql.NVarChar(100), "Tablet").input("slug", sql.VarChar(120), "tablet")
+      .query("SELECT TOP (1) Id AS id FROM dbo.Categories WHERE Slug=@slug OR Name=@name ORDER BY CASE WHEN Slug=@slug THEN 0 ELSE 1 END");
+    let categoryId = Number(categoryResult.recordset[0]?.id);
+    if (!categoryId) {
+      const created = await new sql.Request(transaction).input("name", sql.NVarChar(100), "Tablet").input("slug", sql.VarChar(120), "tablet")
+        .query("INSERT INTO dbo.Categories (Name,Slug,CreatedAt) OUTPUT INSERTED.Id AS id VALUES (@name,@slug,SYSUTCDATETIME())");
+      categoryId = Number(created.recordset[0].id);
+    }
+    for (const item of products) {
+      const entry = bySlug.get(item.slug)!;
+      const exists = await new sql.Request(transaction).input("slug", sql.VarChar(220), item.slug).query("SELECT TOP (1) Id AS id FROM dbo.Products WHERE Slug=@slug");
+      if (exists.recordset.length) { skipped.push(item.name); continue; }
+      let brandResult = await new sql.Request(transaction).input("name", sql.NVarChar(120), item.brand).query("SELECT TOP (1) Id AS id FROM dbo.Brands WHERE Name=@name");
+      let brandId = Number(brandResult.recordset[0]?.id);
+      if (!brandId) {
+        const brandSlug = item.brand.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        brandResult = await new sql.Request(transaction).input("name", sql.NVarChar(120), item.brand).input("slug", sql.VarChar(150), brandSlug)
+          .query("INSERT INTO dbo.Brands (Name,Slug,Status,CreatedAt,UpdatedAt) OUTPUT INSERTED.Id AS id VALUES (@name,@slug,'active',SYSUTCDATETIME(),SYSUTCDATETIME())");
+        brandId = Number(brandResult.recordset[0].id);
+      }
+      const price = Math.min(...entry.configs.map(c => c.price));
+      const description = `${item.name} của ${item.brand}, có lựa chọn dung lượng và màu sắc để bạn chọn. ${entry.price_type}. Một số thông số cần rà soát theo đúng mã phiên bản trong Admin. Tồn kho khởi tạo 5 chiếc tổng cho mỗi mẫu.`;
+      const inserted = await new sql.Request(transaction).input("categoryId", sql.Int, categoryId).input("brandId", sql.Int, brandId)
+        .input("name", sql.NVarChar(200), item.name).input("slug", sql.VarChar(220), item.slug)
+        .input("description", sql.NVarChar(sql.MAX), description).input("price", sql.Decimal(14, 2), price).input("image", sql.NVarChar(1000), item.images[0])
+        .query("INSERT INTO dbo.Products (CategoryId,Name,Slug,Description,Price,StockQuantity,ImageUrl,Status,CreatedAt,UpdatedAt,BrandId) OUTPUT INSERTED.Id AS id VALUES (@categoryId,@name,@slug,@description,@price,5,@image,'active',SYSUTCDATETIME(),SYSUTCDATETIME(),@brandId)");
+      const productId = Number(inserted.recordset[0].id);
+      for (const [index, url] of item.images.entries()) await new sql.Request(transaction).input("productId", sql.Int, productId)
+        .input("url", sql.NVarChar(1000), url).input("alt", sql.NVarChar(250), item.name).input("primary", sql.Bit, index === 0).input("order", sql.Int, index)
+        .query("INSERT INTO dbo.ProductImages (ProductId,ImageUrl,AltText,IsPrimary,SortOrder,CreatedAt) VALUES (@productId,@url,@alt,@primary,@order,SYSUTCDATETIME())");
+      imageCount += item.images.length;
+      let v = 0;
+      for (const config of entry.configs) for (const color of entry.colors) {
+        const stock = v === 0 ? 5 : 0, sku = `IFM-${item.slug.toUpperCase().slice(0, 68)}-${v + 1}`;
+        await new sql.Request(transaction).input("productId", sql.Int, productId).input("sku", sql.NVarChar(100), sku)
+          .input("variantName", sql.NVarChar(150), `${config.ram} / ${config.storage} / ${color}`).input("color", sql.NVarChar(80), color)
+          .input("ram", sql.NVarChar(80), config.ram).input("storage", sql.NVarChar(80), config.storage).input("price", sql.Decimal(18, 2), config.price).input("stock", sql.Int, stock)
+          .query("INSERT INTO dbo.ProductVariants (ProductId,SKU,VariantName,Color,RAM,Storage,Size,Price,StockQuantity,Status,CreatedAt,UpdatedAt) VALUES (@productId,@sku,@variantName,@color,@ram,@storage,NULL,@price,@stock,CASE WHEN @stock>0 THEN 'active' ELSE 'out_of_stock' END,SYSUTCDATETIME(),SYSUTCDATETIME())");
+        v++;
+      }
+      variantCount += v;
+      const specs = [...Object.entries(entry.specs), ["Màu sắc", entry.colors.join(", ")], ["Phiên bản", entry.configs.map(c => `${c.ram}/${c.storage}`).join(", ")], ["Giá tham khảo", entry.price_type], ["Tồn kho", "5 chiếc tổng cho mẫu này; phân bổ vào phiên bản đầu tiên"]];
+      for (const [index, pair] of specs.entries()) {
+        const [specName, specValue] = pair;
+        await new sql.Request(transaction).input("productId", sql.Int, productId).input("group", sql.NVarChar(100), "Thông tin sản phẩm")
+          .input("name", sql.NVarChar(120), specName).input("value", sql.NVarChar(500), specValue).input("order", sql.Int, index + 1)
+          .query("INSERT INTO dbo.ProductSpecs (ProductId,SpecGroup,SpecName,SpecValue,SortOrder) VALUES (@productId,@group,@name,@value,@order)");
+      }
+      added.push(item.name);
+    }
+    await transaction.commit();
+    console.log(JSON.stringify({ added: added.length, skipped: skipped.length, imageCount, variantCount, skippedNames: skipped }, null, 2));
+  } catch (error) { try { await transaction.rollback(); } catch { /* Transaction can already be closed. */ } throw error; }
+  finally { await pool.close(); }
+}
+void main().catch(error => { console.error(error instanceof Error ? error.message : "Không thể nhập danh mục tablet."); process.exitCode = 1; });

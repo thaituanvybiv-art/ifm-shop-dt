@@ -1,0 +1,116 @@
+.ss-wrap {
+  position: relative;
+}
+
+.ss-input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ss-input.form-control {
+  padding-right: 54px;
+  border-radius: 12px;
+}
+
+.ss-actions {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.ss-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-muted, #64748b);
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.ss-icon-btn:hover {
+  background: rgba(100, 116, 139, 0.14);
+  color: var(--ifm-text, #111827);
+}
+
+.ss-chevron {
+  transition: transform 0.18s ease;
+}
+
+.ss-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.ss-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 1080;
+  max-height: 248px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--ifm-border, rgba(15, 23, 42, 0.12));
+  background: var(--surface-card, #ffffff);
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.14);
+}
+
+[data-bs-theme="dark"] .ss-dropdown {
+  background: #1c1f26;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+}
+
+.ss-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ifm-text, #111827);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  white-space: normal;
+  word-break: break-word;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+[data-bs-theme="dark"] .ss-option {
+  color: #f5f5f7;
+}
+
+.ss-option:hover,
+.ss-option.is-highlighted {
+  background: rgba(0, 113, 227, 0.1);
+  color: var(--ifm-primary, #0071e3);
+}
+
+.ss-option.is-selected {
+  font-weight: 650;
+  background: rgba(0, 113, 227, 0.14);
+  color: var(--ifm-primary, #0071e3);
+}
+
+.ss-empty {
+  padding: 12px;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--ifm-muted, #64748b);
+}

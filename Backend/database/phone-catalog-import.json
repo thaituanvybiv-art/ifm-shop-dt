@@ -1,0 +1,1405 @@
+[
+  {
+    "slug": "iphone-14-pro-max",
+    "price_type": "Tham khảo máy mới/cũ theo thị trường",
+    "colors": [
+      "Đen Không Gian",
+      "Bạc",
+      "Vàng",
+      "Tím Đậm"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 12990000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 14990000
+      },
+      {
+        "ram": "6GB",
+        "storage": "512GB",
+        "price": 17990000
+      },
+      {
+        "ram": "6GB",
+        "storage": "1TB",
+        "price": 20990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,7 inch, ProMotion 120Hz",
+      "Chip": "Apple A16 Bionic",
+      "Camera sau": "Chính 48MP, góc siêu rộng 12MP, tele 12MP",
+      "Camera trước": "12MP",
+      "Kết nối": "5G, Wi-Fi 6, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-16-pro-max",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Titan Sa Mạc",
+      "Titan Tự Nhiên",
+      "Titan Trắng",
+      "Titan Đen"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 34990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 40990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "1TB",
+        "price": 47990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,9 inch, ProMotion 120Hz",
+      "Chip": "Apple A18 Pro",
+      "Camera sau": "Chính 48MP, góc siêu rộng 48MP, tele 12MP",
+      "Camera trước": "12MP",
+      "Kết nối": "5G, Wi-Fi 7, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-15",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Xanh Dương",
+      "Hồng",
+      "Vàng",
+      "Xanh Lá"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 18990000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 21310000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,1 inch",
+      "Chip": "Apple A16 Bionic",
+      "Camera sau": "Chính 48MP, góc siêu rộng 12MP",
+      "Camera trước": "12MP",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-16",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Trắng",
+      "Hồng",
+      "Xanh Mòng Két",
+      "Xanh Lưu Ly"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 20790000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 24990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 30990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,1 inch",
+      "Chip": "Apple A18",
+      "Camera sau": "Chính 48MP, góc siêu rộng 12MP",
+      "Camera trước": "12MP",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-16e",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Trắng"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 16990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 20990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 25810000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,1 inch",
+      "Chip": "Apple A18",
+      "Camera sau": "Fusion 48MP",
+      "Camera trước": "12MP",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-17",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Trắng",
+      "Đen",
+      "Xanh Dương",
+      "Xanh Lá",
+      "Tím"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 26990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 30810000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,3 inch, ProMotion 120Hz",
+      "Chip": "Apple A19",
+      "Camera sau": "Hai camera Fusion 48MP",
+      "Camera trước": "18MP Center Stage",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-17-pro-max",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Cam Vũ Trụ",
+      "Xanh Đậm",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 34990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 43810000
+      },
+      {
+        "ram": "12GB",
+        "storage": "1TB",
+        "price": 50310000
+      },
+      {
+        "ram": "12GB",
+        "storage": "2TB",
+        "price": 63310000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,9 inch, ProMotion 120Hz",
+      "Chip": "Apple A19 Pro",
+      "Camera sau": "Ba camera Fusion 48MP",
+      "Camera trước": "18MP Center Stage",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-18-pro-max",
+    "price_type": "Giá tham khảo nhà bán lẻ",
+    "colors": [
+      "Đỏ Burgundy",
+      "Băng Thanh",
+      "Bạc",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 41990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 46990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 55990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "2TB",
+        "price": 67990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super Retina XDR OLED 6,9 inch, ProMotion 120Hz",
+      "Chip": "Apple A20 Pro (tham khảo theo thế hệ)",
+      "Camera sau": "Hệ thống camera Pro nhiều tiêu cự",
+      "Camera trước": "Camera TrueDepth",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "iphone-duo",
+    "price_type": "Giá tham khảo nhà bán lẻ",
+    "colors": [
+      "Trắng Ánh Sao",
+      "Trời Đêm"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 64990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 69990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 79990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "2TB",
+        "price": 89990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Màn hình gập 7,6 inch và màn hình ngoài 5,4 inch",
+      "Chip": "Apple silicon dòng A (tham khảo)",
+      "Camera sau": "Hệ thống camera kép",
+      "Camera trước": "Camera TrueDepth",
+      "Kết nối": "5G, USB-C, NFC",
+      "Hệ điều hành": "iOS",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-a08",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh Dương",
+      "Xanh Lá",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "64GB",
+        "price": 4790000
+      },
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 5590000
+      }
+    ],
+    "specs": {
+      "Màn hình": "PLS LCD 6,7 inch HD+",
+      "Chip": "MediaTek Helio G99+",
+      "Camera sau": "50MP + 2MP",
+      "Camera trước": "8MP",
+      "Pin và sạc": "6000mAh, sạc 25W",
+      "Kết nối": "4G, Wi-Fi, Bluetooth",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "IP64"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-a37",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Trắng",
+      "Xanh Lá",
+      "Tím"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 9390000
+      },
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 10390000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 11190000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super AMOLED 6,7 inch Full HD+, 120Hz",
+      "Chip": "Samsung Exynos 1480",
+      "Camera sau": "50MP OIS + 8MP + 5MP",
+      "Camera trước": "12MP",
+      "Pin và sạc": "5000mAh, sạc nhanh 45W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android 16",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-a57",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Tím",
+      "Đen",
+      "Trắng",
+      "Xanh Dương"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 11990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 12990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 13790000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Super AMOLED 6,7 inch Full HD+, 120Hz",
+      "Chip": "Samsung Exynos dòng 2026 (tham khảo)",
+      "Camera sau": "Chính 50MP OIS và camera góc rộng/độ sâu",
+      "Camera trước": "12MP",
+      "Pin và sạc": "5000mAh, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s25-fe",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh Haze",
+      "Đen Smoke",
+      "Xanh Navy",
+      "Trắng Snow"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 14390000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 16790000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 18590000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Dynamic AMOLED 2X 6,7 inch Full HD+, 120Hz",
+      "Chip": "Samsung Exynos 2400",
+      "Camera sau": "50MP OIS + 12MP góc rộng + 8MP tele",
+      "Camera trước": "12MP",
+      "Pin và sạc": "4900mAh, sạc nhanh 45W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s25-ultra",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen Titan",
+      "Xám Titan",
+      "Bạc Titan",
+      "Xanh Titan"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 26490000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 30490000
+      },
+      {
+        "ram": "12GB",
+        "storage": "1TB",
+        "price": 36490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Dynamic AMOLED 2X 6,9 inch QHD+, 120Hz",
+      "Chip": "Snapdragon 8 Elite for Galaxy",
+      "Camera sau": "200MP + 50MP + 10MP + 50MP",
+      "Camera trước": "12MP",
+      "Pin và sạc": "5000mAh, sạc nhanh 45W",
+      "Kết nối": "5G, Wi-Fi 7, NFC",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-s26-ultra",
+    "price_type": "Giá niêm yết tham khảo Samsung",
+    "colors": [
+      "Đen",
+      "Trắng",
+      "Vàng Hồng",
+      "Bạc Shadow"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 36990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 42990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 51990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Dynamic AMOLED 2X 6,9 inch QHD+, 120Hz",
+      "Chip": "Snapdragon 8 Elite Gen 5 for Galaxy",
+      "Camera sau": "200MP + 50MP góc rộng + camera tele",
+      "Camera trước": "12MP",
+      "Pin và sạc": "5000mAh, sạc nhanh 60W",
+      "Kết nối": "5G, Wi-Fi 7, NFC",
+      "Hệ điều hành": "Android 16",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-z-fold7",
+    "price_type": "Giá niêm yết tham khảo",
+    "colors": [
+      "Xanh Navy",
+      "Đen",
+      "Bạc Shadow"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 46990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 50990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 59990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Màn hình gập chính 8,0 inch và màn hình ngoài 6,5 inch, AMOLED 120Hz",
+      "Chip": "Snapdragon 8 Elite for Galaxy",
+      "Camera sau": "200MP + 12MP góc rộng + 10MP tele",
+      "Camera trước": "Camera trong và ngoài 10MP",
+      "Pin và sạc": "4400mAh, sạc nhanh 25W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "IP48"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-z-fold8-ultra-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Tím",
+      "Bạc",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 52990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 58990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 70990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "Màn hình gập chính khoảng 8 inch và màn hình ngoài 6,5 inch",
+      "Chip": "Snapdragon 8 Elite Gen 5 for Galaxy",
+      "Camera sau": "200MP + 50MP góc rộng + 10MP tele",
+      "Camera trước": "Camera trong và ngoài 10MP",
+      "Pin và sạc": "5000mAh, sạc nhanh 45W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android 16",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "oppo-a6-pro-8gb",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Hồng",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 8290000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 9490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,57 inch Full HD+, 120Hz",
+      "Chip": "MediaTek Helio G100",
+      "Camera sau": "50MP + camera phụ",
+      "Camera trước": "16MP",
+      "Pin và sạc": "7000mAh, SUPERVOOC 80W",
+      "Kết nối": "4G, NFC",
+      "Hệ điều hành": "Android 15",
+      "Kháng nước bụi": "IP66/IP68/IP69"
+    }
+  },
+  {
+    "slug": "oppo-a7-pro-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh",
+      "Titan"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 11940000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 13490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,57 inch Full HD+, tần số quét cao",
+      "Chip": "MediaTek Dimensity 5G",
+      "Camera sau": "50MP và camera phụ",
+      "Camera trước": "16MP",
+      "Pin và sạc": "6500mAh, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Android",
+      "Kháng nước bụi": "Chống bụi/nước (chuẩn cần xác nhận)"
+    }
+  },
+  {
+    "slug": "oppo-find-x10-5g",
+    "price_type": "Ước tính theo phân khúc flagship",
+    "colors": [
+      "Glow",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 32990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 35990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 41990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED cao cấp khoảng 6,8 inch, tần số quét 120Hz",
+      "Chip": "Chip flagship MediaTek/Qualcomm (cần xác nhận phiên bản)",
+      "Camera sau": "Hệ thống camera nhiều tiêu cự",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin lớn, sạc nhanh SUPERVOOC",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "oppo-find-x10-pro-max",
+    "price_type": "Ước tính theo phân khúc flagship",
+    "colors": [
+      "Trắng",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 44990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 52990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED cao cấp khoảng 6,8 inch, tần số quét 120Hz",
+      "Chip": "Chip flagship MediaTek/Qualcomm (cần xác nhận phiên bản)",
+      "Camera sau": "Hệ thống camera flagship nhiều tiêu cự",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin lớn, sạc nhanh SUPERVOOC",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "oppo-find-x9-ultra",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Cam",
+      "Nâu Nhạt"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 45990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,82 inch 2K+, 144Hz",
+      "Chip": "Snapdragon 8 Elite Gen 5",
+      "Camera sau": "Hệ thống camera Hasselblad nhiều tiêu cự, cảm biến chính 200MP",
+      "Camera trước": "50MP",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS 16 / Android 16",
+      "Kháng nước bụi": "Kháng nước/bụi cấp flagship"
+    }
+  },
+  {
+    "slug": "oppo-find-x9s",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Trắng",
+      "Đen",
+      "Tím"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 23990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 26990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,59 inch 1.5K+, 120Hz",
+      "Chip": "MediaTek Dimensity 9500s",
+      "Camera sau": "Ba camera 50MP",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "oppo-reno15-5g-12gb",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Trắng",
+      "Hồng",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 14990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 16990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,6 inch, độ phân giải 1.5K",
+      "Chip": "MediaTek Dimensity dòng 8 (tham khảo)",
+      "Camera sau": "Camera chính 50MP, hệ thống nhiều camera",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "oppo-reno16-f-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Trắng",
+      "Xanh",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 13290000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 14990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,57 inch Full HD+",
+      "Chip": "MediaTek Dimensity 5G tầm trung",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "ColorOS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "realme-16t-5g-8gb",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Xanh",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 9590000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 10490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "LCD 6,8 inch HD+, tần số quét cao",
+      "Chip": "MediaTek Dimensity 5G tầm trung",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G",
+      "Hệ điều hành": "realme UI / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "realme-c100x-4gb",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Vàng",
+      "Đen",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 6090000
+      },
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 6990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "LCD khoảng 6,8 inch HD+",
+      "Chip": "Chip tiết kiệm điện phân khúc phổ thông",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin dung lượng lớn",
+      "Kết nối": "4G, Wi-Fi, Bluetooth",
+      "Hệ điều hành": "realme UI / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "realme-c85-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh",
+      "Đen",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 5290000
+      },
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 5570000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 6290000
+      }
+    ],
+    "specs": {
+      "Màn hình": "LCD khoảng 6,8 inch HD+, tần số quét cao",
+      "Chip": "MediaTek Dimensity 5G tầm trung",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G",
+      "Hệ điều hành": "realme UI / Android",
+      "Kháng nước bụi": "Chống bụi/nước (chuẩn cần xác nhận)"
+    }
+  },
+  {
+    "slug": "realme-p4-power-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Bạc",
+      "Cam"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 14490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,8 inch 1.5K",
+      "Chip": "MediaTek Dimensity 5G tầm trung-cao",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin dung lượng rất lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "realme UI / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "vivo-v60-lite-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Hồng",
+      "Xanh",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 8690000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 12490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,77 inch Full HD+, 120Hz",
+      "Chip": "MediaTek Dimensity 7360-Turbo",
+      "Camera sau": "Camera chính 50MP, camera góc rộng",
+      "Camera trước": "32MP",
+      "Pin và sạc": "6500mAh, sạc nhanh 90W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Funtouch OS / Android",
+      "Kháng nước bụi": "IP65"
+    }
+  },
+  {
+    "slug": "vivo-v70-fe-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Tím",
+      "Bạc",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 13190000
+      },
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 15290000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,83 inch 1.5K, 120Hz",
+      "Chip": "MediaTek Dimensity 7360-Turbo",
+      "Camera sau": "Camera chính 200MP, chống rung OIS",
+      "Camera trước": "32MP",
+      "Pin và sạc": "7000mAh, sạc nhanh 90W",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Funtouch OS / Android",
+      "Kháng nước bụi": "IP68/IP69"
+    }
+  },
+  {
+    "slug": "vivo-v80-lite-5g",
+    "price_type": "Ước tính theo phân khúc",
+    "colors": [
+      "Hồng",
+      "Đen",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 9990000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 11990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,7 inch Full HD+",
+      "Chip": "MediaTek Dimensity 5G tầm trung",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G",
+      "Hệ điều hành": "Funtouch OS / Android",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "vivo-x300-ultra",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "16GB",
+        "storage": "512GB",
+        "price": 35990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,82 inch QHD+, tần số quét cao",
+      "Chip": "Snapdragon dòng flagship 2026",
+      "Camera sau": "Hệ thống ZEISS nhiều tiêu cự, cảm biến chính độ phân giải cao",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "OriginOS / Android",
+      "Kháng nước bụi": "IP68/IP69"
+    }
+  },
+  {
+    "slug": "vivo-y39-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh",
+      "Đen",
+      "Tím"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 6460000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 7420000
+      }
+    ],
+    "specs": {
+      "Màn hình": "LCD 6,68 inch HD+, tần số quét cao",
+      "Chip": "Qualcomm Snapdragon 4 Gen 2",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "6500mAh, sạc nhanh 44W",
+      "Kết nối": "5G",
+      "Hệ điều hành": "Funtouch OS / Android",
+      "Kháng nước bụi": "Chống bụi/nước cơ bản"
+    }
+  },
+  {
+    "slug": "poco-x8-pro-max",
+    "price_type": "Ước tính theo phân khúc",
+    "colors": [
+      "Đen",
+      "Trắng",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 15990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 17990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,8 inch 1.5K, 120Hz",
+      "Chip": "MediaTek Dimensity dòng cao cấp",
+      "Camera sau": "Camera chính 50MP và camera góc rộng",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "xiaomi-17t-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Xanh",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 15990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 17990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,59 inch 1.5K, 120Hz",
+      "Chip": "MediaTek Dimensity 8400 Ultra",
+      "Camera sau": "Camera Leica nhiều tiêu cự, cảm biến chính 50MP",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin dung lượng lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "xiaomi-17t-pro-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đen",
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 19790000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 21990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "1TB",
+        "price": 24990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,83 inch 1.5K, tần số quét cao",
+      "Chip": "MediaTek Dimensity 9500",
+      "Camera sau": "Camera Leica nhiều tiêu cự, cảm biến chính 50MP",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin lớn, sạc nhanh công suất cao",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "xiaomi-poco-f8-pro-5g",
+    "price_type": "Ước tính theo phân khúc",
+    "colors": [
+      "Đen",
+      "Bạc",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 16990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 18990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,6 inch 2K, 120Hz",
+      "Chip": "Snapdragon 8 Elite",
+      "Camera sau": "Camera chính 50MP, tele và góc rộng",
+      "Camera trước": "Camera selfie",
+      "Pin và sạc": "Pin lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "IP68"
+    }
+  },
+  {
+    "slug": "xiaomi-poco-f9-ultra-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đỏ",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 23790000
+      },
+      {
+        "ram": "16GB",
+        "storage": "512GB",
+        "price": 29990000
+      },
+      {
+        "ram": "16GB",
+        "storage": "1TB",
+        "price": 34990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 1.5K, tần số quét 185Hz",
+      "Chip": "Snapdragon 8 Elite Gen 5",
+      "Camera sau": "Camera chính 200MP và hệ thống nhiều camera",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "8050mAh, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-note-15",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Đỏ",
+      "Đen",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 5590000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 7290000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED 6,77 inch Full HD+, 120Hz",
+      "Chip": "MediaTek Helio G100-Ultra",
+      "Camera sau": "108MP + 2MP",
+      "Camera trước": "20MP",
+      "Pin và sạc": "6000mAh, sạc 33W",
+      "Kết nối": "4G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "Chống bụi/nước cơ bản"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-note-17",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Tím",
+      "Bạc",
+      "Đỏ"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 6490000
+      },
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 7010000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 7990000
+      }
+    ],
+    "specs": {
+      "Màn hình": "LCD khoảng 6,99 inch Full HD+, tần số quét cao",
+      "Chip": "Snapdragon 6s Gen 2 4G",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "16MP",
+      "Pin và sạc": "7700mAh, sạc nhanh 45W",
+      "Kết nối": "4G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-note-17-5g",
+    "price_type": "Giá tham khảo bán lẻ",
+    "colors": [
+      "Xanh Dương",
+      "Đỏ",
+      "Đen"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 8490000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 9490000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 10490000
+      }
+    ],
+    "specs": {
+      "Màn hình": "AMOLED khoảng 6,99 inch Full HD+, tần số quét cao",
+      "Chip": "Qualcomm Snapdragon 7s Gen 4 (tham khảo)",
+      "Camera sau": "Camera chính 50MP",
+      "Camera trước": "Camera selfie độ phân giải cao",
+      "Pin và sạc": "Pin lớn, sạc nhanh",
+      "Kết nối": "5G, NFC",
+      "Hệ điều hành": "Xiaomi HyperOS",
+      "Kháng nước bụi": "Chưa xác nhận"
+    }
+  }
+]

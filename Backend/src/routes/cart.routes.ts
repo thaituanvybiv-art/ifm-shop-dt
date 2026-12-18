@@ -1,0 +1,13 @@
+import { Router } from "express";
+import { addItem, emptyCart, getCart, mergeGuestCart, removeItem, updateItem } from "../controllers/cart.controller";
+import { requireAuth } from "../middlewares/auth.middleware";
+import { requireRoles } from "../middlewares/admin.middleware";
+const router = Router();
+router.use(requireAuth, requireRoles("CUSTOMER"));
+router.get("/", getCart);
+router.post("/merge", mergeGuestCart);
+router.post("/items", addItem);
+router.patch("/items/:itemId", updateItem);
+router.delete("/items/:itemId", removeItem);
+router.delete("/", emptyCart);
+export default router;

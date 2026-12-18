@@ -1,0 +1,954 @@
+[
+  {
+    "slug": "huawei-matepad-11-5-s-2026",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 13990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 16990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "HarmonyOS (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "huawei-matepad-12-x-12gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 13990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 16990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "HarmonyOS (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "huawei-matepad-papermatte-11-5-inch-2025",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 9690000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 12690000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11.5 inch",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "HarmonyOS (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "huawei-matepad-pro-12-2-2025",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 22990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "1TB",
+        "price": 27990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "512GB, 1TB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "HarmonyOS (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "huawei-matepad-se-11-inch",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 5490000
+      },
+      {
+        "ram": "4GB",
+        "storage": "256GB",
+        "price": 7490000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "4GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "HarmonyOS (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "ipad-a16-wifi-128gb-2025",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 12090000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 14090000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "6GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-air-11-inch-m3",
+    "price_type": "Giá ước tính tham khảo; cần đối chiếu phiên bản và chỉnh trong Admin",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 17990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 19990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "128GB",
+        "price": 20590000
+      },
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 22590000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-mini-7-2024-wifi-128gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 15990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 17990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "8.8 inch (tham khảo dòng Mini)",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-pro-chip-m5-11-inch",
+    "price_type": "Giá ước tính tham khảo; cần đối chiếu phiên bản và chỉnh trong Admin",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 33990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 36990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-pro-chip-m5-11-inch-wifi-256gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 33990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 36990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "ipad-pro-m4-11-inch-5g-256gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Bạc",
+      "Xám"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 30990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 33990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "11 inch",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi / 5G (theo tên phiên bản)",
+      "Hệ điều hành": "iPadOS"
+    }
+  },
+  {
+    "slug": "lenovo-idea-tab-pro-gen-2-matte-edition",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 16190000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 19190000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "lenovo-idea-tab-wifi-8gb",
+    "price_type": "Giá ước tính tham khảo; cần đối chiếu phiên bản và chỉnh trong Admin",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 8990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 10990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "lenovo-legion-tab-gen-3",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 12210000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 15210000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "lenovo-legion-tab-gen-5",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 20910000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 23910000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "lenovo-yoga-tab-wifi",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 16600000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 19600000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "oppo-pad-5-8gb-256gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 13810000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 16810000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "oppo-pad-mini-wifi-8gb-256gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 24990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 27990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "8.8 inch (tham khảo dòng Mini)",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "oppo-pad-se-wifi-4gb-128gb",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 7290000
+      },
+      {
+        "ram": "4GB",
+        "storage": "256GB",
+        "price": 9290000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "4GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s10-fe",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 13680000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 16680000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s10-lite",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 8590000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 10590000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "6GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s10-plus",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 19990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 22990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s11",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "128GB",
+        "price": 21490000
+      },
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 23490000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s11-ultra",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 28990000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 31990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s12-plus",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 29390000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 32390000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s12-ultra",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "12GB",
+        "storage": "256GB",
+        "price": 34390000
+      },
+      {
+        "ram": "12GB",
+        "storage": "512GB",
+        "price": 37390000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "12GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "samsung-galaxy-tab-s9",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Bạc"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 13490000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 15490000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-pad-8-pro",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "128GB",
+        "price": 14990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 16990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-poco-pad-m1",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "256GB",
+        "price": 8290000
+      },
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 11290000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "256GB, 512GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-poco-pad-x1",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "8GB",
+        "storage": "512GB",
+        "price": 9990000
+      },
+      {
+        "ram": "8GB",
+        "storage": "1TB",
+        "price": 14990000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "8GB",
+      "Bộ nhớ trong": "512GB, 1TB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-pad-2-9-7-inch",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "4GB",
+        "storage": "64GB",
+        "price": 3980000
+      },
+      {
+        "ram": "4GB",
+        "storage": "128GB",
+        "price": 5380000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "9.7 inch",
+      "RAM": "4GB",
+      "Bộ nhớ trong": "64GB, 128GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-pad-2-pro-5g",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 9780000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 11780000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "6GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi / 5G (theo tên phiên bản)",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  },
+  {
+    "slug": "xiaomi-redmi-pad-2-wifi",
+    "price_type": "Giá tham khảo đối chiếu danh sách bán lẻ; cần rà soát khi cập nhật",
+    "colors": [
+      "Xám",
+      "Xanh"
+    ],
+    "configs": [
+      {
+        "ram": "6GB",
+        "storage": "128GB",
+        "price": 6690000
+      },
+      {
+        "ram": "6GB",
+        "storage": "256GB",
+        "price": 8690000
+      }
+    ],
+    "specs": {
+      "Kích thước màn hình": "Kích thước theo mã phiên bản",
+      "RAM": "6GB",
+      "Bộ nhớ trong": "128GB, 256GB",
+      "Chipset": "Thông số theo từng phiên bản; vui lòng xác nhận đúng mã hàng",
+      "Kết nối": "Wi-Fi",
+      "Hệ điều hành": "Android (tùy phiên bản)"
+    }
+  }
+]

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" fill="none" role="img" aria-label="Xiaomi">
+  <rect x="10" y="4" width="24" height="24" rx="7.5" fill="#ff6900"/>
+  <path d="M16 21V11.5h6.2c2.1 0 3.3 1.1 3.3 3.2V21h-2.4v-6c0-.9-.4-1.4-1.3-1.4h-3.4V21H16Zm3.4-4.6h2.2V21h-2.2v-4.6Zm7.6-4.9h2.4V21H27v-9.5Z" fill="#ffffff"/>
+  <text x="42" y="21.5" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="650" letter-spacing="-0.02em">Xiaomi</text>
+</svg>

@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Huawei MatePad 11.5 S 2026",
+    "slug": "huawei-matepad-11-5-s-2026",
+    "brand": "Huawei",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/huawei/huawei-matepad-11-5-s-2026/01.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-11-5-s-2026/02.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-11-5-s-2026/03.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-11-5-s-2026/04.webp"
+    ]
+  },
+  {
+    "name": "Huawei MatePad 12 X 12GB",
+    "slug": "huawei-matepad-12-x-12gb",
+    "brand": "Huawei",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/huawei/huawei-matepad-12-x-12gb/01.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-12-x-12gb/02.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-12-x-12gb/03.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-12-x-12gb/04.webp"
+    ]
+  },
+  {
+    "name": "Huawei MatePad Papermatte 11.5 inch 2025",
+    "slug": "huawei-matepad-papermatte-11-5-inch-2025",
+    "brand": "Huawei",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/huawei/huawei-matepad-papermatte-11-5-inch-2025/01.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-papermatte-11-5-inch-2025/02.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-papermatte-11-5-inch-2025/03.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-papermatte-11-5-inch-2025/04.webp"
+    ]
+  },
+  {
+    "name": "Huawei MatePad Pro 12.2 2025",
+    "slug": "huawei-matepad-pro-12-2-2025",
+    "brand": "Huawei",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/huawei/huawei-matepad-pro-12-2-2025/01.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-pro-12-2-2025/02.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-pro-12-2-2025/03.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-pro-12-2-2025/04.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-pro-12-2-2025/05.webp"
+    ]
+  },
+  {
+    "name": "Huawei MatePad SE 11 inch",
+    "slug": "huawei-matepad-se-11-inch",
+    "brand": "Huawei",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/huawei/huawei-matepad-se-11-inch/01.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-se-11-inch/02.webp",
+      "/uploads/products/tablet-import/huawei/huawei-matepad-se-11-inch/03.webp"
+    ]
+  },
+  {
+    "name": "iPad A16 Wifi 128GB 2025",
+    "slug": "ipad-a16-wifi-128gb-2025",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-a16-wifi-128gb-2025/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-a16-wifi-128gb-2025/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-a16-wifi-128gb-2025/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-a16-wifi-128gb-2025/04.webp"
+    ]
+  },
+  {
+    "name": "iPad Air 11 inch M3",
+    "slug": "ipad-air-11-inch-m3",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m3/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m3/02.jpg",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m3/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m3/04.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m3/05.webp"
+    ]
+  },
+  {
+    "name": "iPad Air 11 inch M4 Wifi 128GB 2026  Chính hãng",
+    "slug": "ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang/04.webp",
+      "/uploads/products/tablet-import/apple/ipad-air-11-inch-m4-wifi-128gb-2026-chinh-hang/05.webp"
+    ]
+  },
+  {
+    "name": "iPad mini 7 2024 Wifi 128GB",
+    "slug": "ipad-mini-7-2024-wifi-128gb",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-mini-7-2024-wifi-128gb/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-mini-7-2024-wifi-128gb/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-mini-7-2024-wifi-128gb/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-mini-7-2024-wifi-128gb/04.webp"
+    ]
+  },
+  {
+    "name": "iPad Pro chip M5 11 inch",
+    "slug": "ipad-pro-chip-m5-11-inch",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch/04.webp"
+    ]
+  },
+  {
+    "name": "iPad Pro chip M5 11 inch Wifi 256GB",
+    "slug": "ipad-pro-chip-m5-11-inch-wifi-256gb",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch-wifi-256gb/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch-wifi-256gb/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch-wifi-256gb/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-chip-m5-11-inch-wifi-256gb/04.webp"
+    ]
+  },
+  {
+    "name": "iPad Pro M4 11 inch 5G 256GB",
+    "slug": "ipad-pro-m4-11-inch-5g-256gb",
+    "brand": "Apple",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/apple/ipad-pro-m4-11-inch-5g-256gb/01.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-m4-11-inch-5g-256gb/02.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-m4-11-inch-5g-256gb/03.webp",
+      "/uploads/products/tablet-import/apple/ipad-pro-m4-11-inch-5g-256gb/04.webp"
+    ]
+  },
+  {
+    "name": "Lenovo Idea Tab Pro Gen 2 Matte Edition",
+    "slug": "lenovo-idea-tab-pro-gen-2-matte-edition",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-pro-gen-2-matte-edition/01.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-pro-gen-2-matte-edition/02.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-pro-gen-2-matte-edition/03.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-pro-gen-2-matte-edition/04.webp"
+    ]
+  },
+  {
+    "name": "Lenovo Idea Tab Wifi 8GB",
+    "slug": "lenovo-idea-tab-wifi-8gb",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-wifi-8gb/01.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-wifi-8gb/02.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-wifi-8gb/03.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-wifi-8gb/04.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-idea-tab-wifi-8gb/05.webp"
+    ]
+  },
+  {
+    "name": "Lenovo Legion Tab Gen 3",
+    "slug": "lenovo-legion-tab-gen-3",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-3/01.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-3/02.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-3/03.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-3/04.webp"
+    ]
+  },
+  {
+    "name": "Lenovo Legion Tab Gen 5",
+    "slug": "lenovo-legion-tab-gen-5",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-5/01.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-5/02.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-5/03.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-legion-tab-gen-5/04.webp"
+    ]
+  },
+  {
+    "name": "Lenovo Yoga Tab Wifi",
+    "slug": "lenovo-yoga-tab-wifi",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/lenovo/lenovo-yoga-tab-wifi/01.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-yoga-tab-wifi/02.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-yoga-tab-wifi/03.webp",
+      "/uploads/products/tablet-import/lenovo/lenovo-yoga-tab-wifi/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Pad 5 8GB 256GB",
+    "slug": "oppo-pad-5-8gb-256gb",
+    "brand": "OPPO",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/oppo/oppo-pad-5-8gb-256gb/01.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-5-8gb-256gb/02.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-5-8gb-256gb/03.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-5-8gb-256gb/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Pad Mini Wifi 8GB 256GB",
+    "slug": "oppo-pad-mini-wifi-8gb-256gb",
+    "brand": "OPPO",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/oppo/oppo-pad-mini-wifi-8gb-256gb/01.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-mini-wifi-8gb-256gb/02.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-mini-wifi-8gb-256gb/03.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-mini-wifi-8gb-256gb/04.webp"
+    ]
+  },
+  {
+    "name": "OPPO Pad SE WiFi 4GB 128GB",
+    "slug": "oppo-pad-se-wifi-4gb-128gb",
+    "brand": "OPPO",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/oppo/oppo-pad-se-wifi-4gb-128gb/01.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-se-wifi-4gb-128gb/02.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-se-wifi-4gb-128gb/03.webp",
+      "/uploads/products/tablet-import/oppo/oppo-pad-se-wifi-4gb-128gb/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S10 FE",
+    "slug": "samsung-galaxy-tab-s10-fe",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-fe/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-fe/02.png",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-fe/03.png",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-fe/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S10 Lite",
+    "slug": "samsung-galaxy-tab-s10-lite",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-lite/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-lite/02.jpg",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-lite/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-lite/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S10 Plus",
+    "slug": "samsung-galaxy-tab-s10-plus",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-plus/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-plus/02.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-plus/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s10-plus/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S11",
+    "slug": "samsung-galaxy-tab-s11",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11/02.jpg",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11/04.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11/05.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S11 Ultra",
+    "slug": "samsung-galaxy-tab-s11-ultra",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11-ultra/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11-ultra/02.jpg",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11-ultra/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s11-ultra/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S12 Plus",
+    "slug": "samsung-galaxy-tab-s12-plus",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-plus/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-plus/02.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-plus/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-plus/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S12 Ultra",
+    "slug": "samsung-galaxy-tab-s12-ultra",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-ultra/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-ultra/02.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-ultra/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s12-ultra/04.webp"
+    ]
+  },
+  {
+    "name": "Samsung Galaxy Tab S9",
+    "slug": "samsung-galaxy-tab-s9",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s9/01.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s9/02.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s9/03.webp",
+      "/uploads/products/tablet-import/samsung/samsung-galaxy-tab-s9/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Pad 8 Pro",
+    "slug": "xiaomi-pad-8-pro",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-pad-8-pro/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-pad-8-pro/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-pad-8-pro/03.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-pad-8-pro/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Poco Pad M1",
+    "slug": "xiaomi-poco-pad-m1",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-m1/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-m1/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-m1/03.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-m1/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Poco Pad X1",
+    "slug": "xiaomi-poco-pad-x1",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-x1/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-x1/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-x1/03.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-poco-pad-x1/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Pad 2 9.7 inch",
+    "slug": "xiaomi-redmi-pad-2-9-7-inch",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-9-7-inch/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-9-7-inch/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-9-7-inch/03.jpg",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-9-7-inch/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Pad 2 Pro 5G",
+    "slug": "xiaomi-redmi-pad-2-pro-5g",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-pro-5g/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-pro-5g/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-pro-5g/03.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-pro-5g/04.webp"
+    ]
+  },
+  {
+    "name": "Xiaomi Redmi Pad 2 Wifi",
+    "slug": "xiaomi-redmi-pad-2-wifi",
+    "brand": "Xiaomi",
+    "category": "Tablet",
+    "images": [
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-wifi/01.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-wifi/02.webp",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-wifi/03.jpg",
+      "/uploads/products/tablet-import/xiaomi/xiaomi-redmi-pad-2-wifi/04.webp"
+    ]
+  }
+]
